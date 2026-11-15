@@ -39,24 +39,23 @@
 
 
 <p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/e150f544-ebe1-4709-881c-bd2dc79189d8"
-    width="650"
-    alt="最短ルート"
-  />
+ <img width="1137" height="1136" alt="スクリーンショット 2026-11-15 095404" src="https://github.com/user-attachments/assets/c3ae46e2-f2ec-4aed-a8e7-d0e73aa7c8c8" />
 </p>
 <p align="center">
   <strong>最短ルート</strong><br>
 </p>
 
 <br>
-
 <p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/65eb7d35-bbb2-4637-9537-b8ff16527978"
-    width="650"
-    alt="安全なルート"
-  />
+<img width="1152" height="1127" alt="スクリーンショット 2026-11-15 095415" src="https://github.com/user-attachments/assets/80e0f902-74d8-419e-beca-0f6f401ade1c" />
+</p>
+<p align="center">
+  <strong>バランス
+ルート</strong><br>
+</p>
+<br>
+<p align="center">
+ <img width="1132" height="1082" alt="スクリーンショット 2026-11-15 095425" src="https://github.com/user-attachments/assets/ba763863-626a-4de0-85fc-b5bc9fd8af1b" />
 </p>
 <p align="center">
   <strong>安全なルート</strong><br>
